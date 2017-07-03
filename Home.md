@@ -8,12 +8,8 @@ En principio, basta con subir la carpeta www y el config.xml para que funcione. 
  var songLink = links[click_numero].split("\/");
 
 ### añadir varias fuentes en una etiqueta <audio>
-<audio  id="sonido" width="" height="" controls preload="" autoplay**>** 
-
-        **<source src=**"file:///storage/sdcard1/music/BrotesDeOlivo/ambiente.mp3" type="audio/mpeg"**>** 
-
+<audio  id="sonido" width="" height="" controls preload="" autoplay**>**  
+        **<source src=**"file:///storage/sdcard1/music/BrotesDeOlivo/ambiente.mp3" type="audio/mpeg"**>**  
         <source src="res/ambiente.mp3" type="audio/mpeg">  
-
         <source src="https://dl.dropbox.com/s/ypqmvs7fdzqqsc0/ambiente.mp3" type="audio/mpeg">  
-
 **</audio>**
