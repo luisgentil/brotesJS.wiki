@@ -18,3 +18,6 @@ Cómo añadir varias fuentes a la misma etiqueta, de forma que pueda sonar si fa
         <source src="https://dl.dropbox.com/s/ypqmvs7fdzqqsc0/ambiente.mp3" type="audio/mpeg">  
 
 </audio>`
+
+### JS - Cómo averiguar el tipo de variable
+http://www.etnassoft.com/2011/08/16/como-obtener-el-tipo-de-datos-preciso-de-una-variable-en-javascript/
